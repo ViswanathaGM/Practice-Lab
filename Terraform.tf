@@ -1,6 +1,6 @@
 print ("Hello World")
 Print ("second commit")
-print ("Thired commit")
+print ("commit")
 print ("Edited from GitHub")
 print ("second edit from GitHub")
 print ("edited from Visual studio")
